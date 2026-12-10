@@ -1,62 +1,162 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Personal website" />
-    <title>Personal Website</title>
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <main class="page">
-      <header class="header">
-        <h1>Your Name</h1>
-        <p class="headline">Research interests · Field · Institution</p>
-        <nav class="contact" aria-label="Main navigation">
-          <a href="#about">About</a>
-          <span aria-hidden="true">·</span>
-          <a href="#projects">Projects</a>
-          <span aria-hidden="true">·</span>
-          <a href="#contact">Contact</a>
-        </nav>
-      </header>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1120" />
+  <meta name="description" content="Chen Yang — research in reinforcement learning, LLM agents, and learning-based control." />
+  <title>Chen Yang | Personal Website</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/github-mark.svg" />
+  <link rel="stylesheet" href="style.css?v=6" />
+  <script src="script.js?v=5" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="#about">Chen Yang</a>
+      <nav aria-label="Main navigation">
+        <a class="active" aria-current="location" href="#about">About</a>
+        <a href="#publications">Publications</a>
+        <a href="#education">Education</a>
+        <a href="#internships">Internships</a>
+        <a href="#awards">Awards</a>
+      </nav>
+    </div>
+  </header>
 
+  <div class="shell layout">
+    <aside class="profile" aria-label="Personal information">
+      <img class="portrait" src="assets/portrait.png" alt="Portrait of Chen Yang" width="184" height="240" />
+      <h1>Chen Yang</h1>
+      <p class="profile-role">Master’s Student<br />Electronic Information</p>
+      <p class="affiliation">Fudan University<br /><span>Shanghai, China</span></p>
+      <div class="profile-links">
+        <a href="mailto:24212020217@m.fudan.edu.cn"><svg class="icon" aria-hidden="true"><use href="assets/icons/feather.svg#mail" /></svg>Email</a>
+        <a href="https://github.com/ycchen233" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="assets/icons/feather.svg#github" /></svg>GitHub</a>
+      </div>
+    </aside>
+
+    <main>
       <section id="about" aria-labelledby="about-title">
         <h2 id="about-title">About</h2>
-        <p class="intro">A short introduction about your background, interests and current work.</p>
-        <p class="interests">Research area <span aria-hidden="true">/</span> Topic <span aria-hidden="true">/</span> Interest</p>
+        <p class="phd-notice">I’m applying for PhD positions. If you’re interested in my background, please <a href="mailto:24212020217@m.fudan.edu.cn">get in touch!</a> 😊</p>
+        <p class="introduction">I am a master’s student in Electronic Information at Fudan University, working with Prof. Xiaofeng Yang and Prof. Jianbo Yu.</p>
+        <p>I am interested in learning and decision-making, especially reinforcement learning and how agents learn through interaction with their environments to solve complex tasks. My current work spans LLM agents for electronic design automation and learning-based precision motion control.</p>
       </section>
 
-      <section id="projects" aria-labelledby="projects-title">
-        <h2 id="projects-title">Selected Projects</h2>
-        <div class="entry">
-          <div class="entry-head">
-            <span class="entry-title">Project title</span>
-            <span class="entry-date">Year</span>
-          </div>
-          <p>A brief description of the project and your contribution.</p>
-        </div>
+      <section id="research-interests" aria-labelledby="research-interests-title">
+        <h2 id="research-interests-title">Research Interests</h2>
+        <p>Reinforcement learning · LLM agents · Learning-based control</p>
       </section>
 
-      <section aria-labelledby="education-title">
+      <section id="publications" aria-labelledby="publications-title">
+        <h2 id="publications-title">Publications</h2>
+        <p class="author-legend"><sup>†</sup> Research supervisor <span aria-hidden="true">·</span> <sup>*</sup> Primary advisor</p>
+        <ol class="publication-list">
+          <li class="paper-with-figure">
+            <button class="paper-figure" type="button" aria-label="Enlarge Tcl generation figure" aria-haspopup="dialog">
+              <img src="assets/papers/tcl-generation-framework.png" alt="Recursive self-improvement framework with proposer and synthesizer training." width="1426" height="559" />
+            </button>
+            <div>
+            <h3>Beyond Design-Dependent Training: Recursive Self-Improvement for EDA Tool Script Generation</h3>
+            <p class="authors"><strong>Chen Yang</strong>, Jianbo Yu<sup>†</sup>, Xiaofeng Yang<sup>*</sup>, et al.</p>
+            <p class="publication-meta"><span>Design Automation Conference (DAC 2027)</span><span class="status">Under review</span></p>
+            <p class="paper-summary">We develop a design-independent learning framework for EDA script generation, combining domain-specific fine-tuning, reinforcement learning, and proposer–synthesizer co-evolution.</p>
+            </div>
+          </li>
+          <li class="paper-with-figure">
+            <button class="paper-figure" type="button" aria-label="Enlarge TimingECO-Bench figure" aria-haspopup="dialog">
+              <img src="assets/papers/timingeco-overview.png" alt="TimingECO-Bench task construction, autonomous repair, and independent evaluation." width="1576" height="745" />
+            </button>
+            <div>
+            <h3>TimingECO-Bench: Evaluating LLM Agents for Autonomous Multi-Corner Timing ECO</h3>
+            <p class="authors"><strong>Chen Yang</strong>, Jianbo Yu<sup>†</sup>, Xiaofeng Yang<sup>*</sup>, et al.</p>
+            <p class="publication-meta"><span>Design Automation Conference (DAC 2027)</span><span class="status">Under review</span></p>
+            <p class="paper-summary">TimingECO-Bench evaluates LLM agents’ long-horizon decision-making and tool use for multi-corner timing optimization while preserving circuit functionality.</p>
+            <div class="resource-links">
+              <a href="https://timingeco-bench.github.io/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="assets/icons/feather.svg#external-link" /></svg>Project website</a>
+              <a href="https://github.com/ycchen233/TimingECO-Bench" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="assets/icons/feather.svg#github" /></svg>Repository</a>
+            </div>
+            </div>
+          </li>
+          <li class="paper-with-figure">
+            <button class="paper-figure" type="button" aria-label="Enlarge GCMAC platform figure" aria-haspopup="dialog">
+              <img src="assets/papers/gcmac-platform.png?v=2" alt="Precision motion control experimental platform alongside the GCMAC and sliding-mode feedback control architecture." width="1800" height="656" />
+            </button>
+            <div>
+            <h3>Online GCMAC Feedforward Learning With Sliding-Mode Feedback for Precision Step-and-Scan Motion Control</h3>
+            <p class="authors">Jianbo Yu<sup>†</sup>, <strong>Chen Yang</strong>, Xiaofeng Yang<sup>*</sup>, et al.</p>
+            <p class="publication-meta"><span>IEEE Transactions on Control Systems Technology (TCST)</span><span class="status">Under review</span></p>
+            <p class="paper-summary">We combine online feedforward learning with sliding-mode feedback to learn compensation from corrective control signals and reuse it across successive precision scans.</p>
+            </div>
+          </li>
+          <li>
+            <h3>Historical Information Encoder-Based Reinforcement Learning for Adaptive Motion Control of Precision Motion Stage Systems</h3>
+            <p class="authors">Jianbo Yu<sup>†</sup>, Wenchao Zhuo, Kaicheng Yu, Xiaofeng Yang<sup>*</sup>, Yu Sun, Naihao Xue, <strong>Chen Yang</strong>.</p>
+            <p class="publication-meta"><span>IEEE Transactions on Control of Network Systems (TCNS)</span><span class="status accepted">Accepted</span></p>
+          </li>
+          <li>
+            <h3>Granule-R1: Self-Adaptive Granularity Management for Agentic QA via Boundary-Aware Multi-LLM Routing</h3>
+            <p class="authors">Naihao Xue, Jianbo Yu<sup>†</sup>, <strong>Chen Yang</strong>, Shifu Yan, Qingchao Jiang, Xiaofeng Yang<sup>*</sup>.</p>
+            <p class="publication-meta"><span class="status preparation">Awaiting submission</span></p>
+          </li>
+        </ol>
+      </section>
+
+      <section id="education" aria-labelledby="education-title">
         <h2 id="education-title">Education</h2>
-        <div class="entry">
-          <div class="entry-head">
-            <span class="entry-title">Institution</span>
-            <span class="entry-date">20XX — Present</span>
+        <div class="experience-item">
+          <p class="date">2024.09 — 2027.06</p>
+          <div>
+            <h3>Fudan University</h3>
+            <p>Master of Engineering</p>
+            <p class="academic-record">GPA: 3.73/4.0 · Rank: 22/273 (top 10%)</p>
+            <p class="coursework">Highlighted coursework: System-Level Programmable Chip Design (A); Parallel Computing: Architecture and Programming (A); Embedded Systems Design (A).</p>
           </div>
-          <p>Degree · Field of study</p>
+        </div>
+        <div class="experience-item">
+          <p class="date">2020.09 — 2024.06</p>
+          <div>
+            <h3>Donghua University</h3>
+            <p>Bachelor of Engineering</p>
+            <p class="academic-record">Average: 87/100 · Top 10% · Outstanding Graduate</p>
+            <p class="coursework">Highlighted coursework: Linear Algebra (100/100); Single-variable Calculus II (99/100); Probability and Statistics (96/100); Discrete Mathematics (93/100).</p>
+          </div>
         </div>
       </section>
 
-      <section id="contact" aria-labelledby="contact-title">
-        <h2 id="contact-title">Contact</h2>
-        <p class="intro">name@example.com</p>
+      <section id="internships" aria-labelledby="internships-title">
+        <h2 id="internships-title">Internships</h2>
+        <div class="experience-item">
+          <p class="date">2025.07 — 2026.12</p>
+          <div><h3>Huawei HiSilicon</h3><p class="role">Research Intern · University–Industry Collaboration</p><p>Researched learning methods for EDA script generation and evaluated LLM agents on multi-corner timing optimization.</p></div>
+        </div>
+        <div class="experience-item">
+          <p class="date">2023.03 — 2023.07</p>
+          <div><h3>University of Michigan–Shanghai Jiao Tong University Joint Institute</h3><p class="role">Research Intern · Machine Learning for Materials</p><p>Machine-learning classification of polyanion rotational effects in sodium-ion solid electrolytes.</p></div>
+        </div>
+        <div class="experience-item">
+          <p class="date">2023.01 — 2023.09</p>
+          <div><h3>Solvay · E2P2L</h3><p class="role">Computational Research Assistant</p><p>First-principles calculations of organic molecule adsorption on hematite surfaces.</p></div>
+        </div>
       </section>
 
-      <footer class="footer">
-        <p>Personal Website</p>
-      </footer>
+      <section id="awards" aria-labelledby="awards-title">
+        <h2 id="awards-title">Competition Awards</h2>
+        <div class="experience-item">
+          <p class="date">2023</p>
+          <div><h3>RAICOM Robot Developer Competition</h3><p>First Prize, National Finals · Team Captain</p><p class="muted">Computer vision, motion planning, and robotic manipulation.</p></div>
+        </div>
+        <div class="experience-item">
+          <p class="date">2022</p>
+          <div><h3>Shanghai University Student Engineering Practice and Innovation Competition</h3><p>Grand Prize · Team Captain</p><p class="muted">Computer vision, feedback control, and embedded systems.</p></div>
+        </div>
+      </section>
+      <footer class="footer">© 2026 Chen Yang</footer>
     </main>
-  </body>
+  </div>
+  <dialog class="image-preview" aria-label="Enlarged paper figure">
+    <img alt="" draggable="false" />
+    <p>Click anywhere to close · Esc</p>
+  </dialog>
+</body>
 </html>
