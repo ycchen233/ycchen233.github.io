@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Personal website" />
+    <title>Personal Website</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="header">
+        <h1>Your Name</h1>
+        <p class="headline">Research interests · Field · Institution</p>
+        <nav class="contact" aria-label="Main navigation">
+          <a href="#about">About</a>
+          <span aria-hidden="true">·</span>
+          <a href="#projects">Projects</a>
+          <span aria-hidden="true">·</span>
+          <a href="#contact">Contact</a>
+        </nav>
+      </header>
+
+      <section id="about" aria-labelledby="about-title">
+        <h2 id="about-title">About</h2>
+        <p class="intro">A short introduction about your background, interests and current work.</p>
+        <p class="interests">Research area <span aria-hidden="true">/</span> Topic <span aria-hidden="true">/</span> Interest</p>
+      </section>
+
+      <section id="projects" aria-labelledby="projects-title">
+        <h2 id="projects-title">Selected Projects</h2>
+        <div class="entry">
+          <div class="entry-head">
+            <span class="entry-title">Project title</span>
+            <span class="entry-date">Year</span>
+          </div>
+          <p>A brief description of the project and your contribution.</p>
+        </div>
+      </section>
+
+      <section aria-labelledby="education-title">
+        <h2 id="education-title">Education</h2>
+        <div class="entry">
+          <div class="entry-head">
+            <span class="entry-title">Institution</span>
+            <span class="entry-date">20XX — Present</span>
+          </div>
+          <p>Degree · Field of study</p>
+        </div>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <p class="intro">name@example.com</p>
+      </section>
+
+      <footer class="footer">
+        <p>Personal Website</p>
+      </footer>
+    </main>
+  </body>
+</html>
