@@ -39,7 +39,7 @@ document.querySelectorAll('.site-header a[href^="#"]').forEach((link) => {
 const imagePreview = document.querySelector('.image-preview');
 const previewImage = imagePreview.querySelector('img');
 
-document.querySelectorAll('.paper-figure').forEach((button) => {
+document.querySelectorAll('.figure-button').forEach((button) => {
   button.addEventListener('click', () => {
     const image = button.querySelector('img');
     previewImage.src = image.src;

@@ -6,8 +6,8 @@
   <meta name="description" content="Chen Yang — research in reinforcement learning, LLM agents, and learning-based control." />
   <title>Chen Yang | Personal Website</title>
   <link rel="icon" type="image/svg+xml" href="assets/icons/github-mark.svg" />
-  <link rel="stylesheet" href="style.css?v=6" />
-  <script src="script.js?v=5" defer></script>
+  <link rel="stylesheet" href="style.css?v=8" />
+  <script src="script.js?v=6" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -45,7 +45,7 @@
 
       <section id="research-interests" aria-labelledby="research-interests-title">
         <h2 id="research-interests-title">Research Interests</h2>
-        <p>Reinforcement learning · LLM agents · Learning-based control</p>
+        <p>Reinforcement learning · LLM agents · Learning-based control · Robot manipulation</p>
       </section>
 
       <section id="publications" aria-labelledby="publications-title">
@@ -53,7 +53,7 @@
         <p class="author-legend"><sup>†</sup> Research supervisor <span aria-hidden="true">·</span> <sup>*</sup> Primary advisor</p>
         <ol class="publication-list">
           <li class="paper-with-figure">
-            <button class="paper-figure" type="button" aria-label="Enlarge Tcl generation figure" aria-haspopup="dialog">
+            <button class="figure-button" type="button" aria-label="Enlarge Tcl generation figure" aria-haspopup="dialog">
               <img src="assets/papers/tcl-generation-framework.png" alt="Recursive self-improvement framework with proposer and synthesizer training." width="1426" height="559" />
             </button>
             <div>
@@ -64,7 +64,7 @@
             </div>
           </li>
           <li class="paper-with-figure">
-            <button class="paper-figure" type="button" aria-label="Enlarge TimingECO-Bench figure" aria-haspopup="dialog">
+            <button class="figure-button" type="button" aria-label="Enlarge TimingECO-Bench figure" aria-haspopup="dialog">
               <img src="assets/papers/timingeco-overview.png" alt="TimingECO-Bench task construction, autonomous repair, and independent evaluation." width="1576" height="745" />
             </button>
             <div>
@@ -79,7 +79,7 @@
             </div>
           </li>
           <li class="paper-with-figure">
-            <button class="paper-figure" type="button" aria-label="Enlarge GCMAC platform figure" aria-haspopup="dialog">
+            <button class="figure-button" type="button" aria-label="Enlarge GCMAC platform figure" aria-haspopup="dialog">
               <img src="assets/papers/gcmac-platform.png?v=2" alt="Precision motion control experimental platform alongside the GCMAC and sliding-mode feedback control architecture." width="1800" height="656" />
             </button>
             <div>
@@ -142,19 +142,32 @@
 
       <section id="awards" aria-labelledby="awards-title">
         <h2 id="awards-title">Competition Awards</h2>
-        <div class="experience-item">
-          <p class="date">2023</p>
-          <div><h3>RAICOM Robot Developer Competition</h3><p>First Prize, National Finals · Team Captain</p><p class="muted">Computer vision, motion planning, and robotic manipulation.</p></div>
+        <div class="experience-item award-with-figure">
+          <button class="figure-button" type="button" aria-label="Enlarge RAICOM competition photo" aria-haspopup="dialog">
+            <img src="assets/awards/raicom.png" alt="Team members working on a robot at the RAICOM competition." width="545" height="703" />
+          </button>
+          <div><p class="date">2023</p><h3>RAICOM Robot Developer Competition</h3><p>First Prize, National Finals · Team Captain</p><p class="muted">Computer vision, motion planning, and robotic manipulation.</p></div>
         </div>
-        <div class="experience-item">
-          <p class="date">2022</p>
-          <div><h3>Shanghai University Student Engineering Practice and Innovation Competition</h3><p>Grand Prize · Team Captain</p><p class="muted">Computer vision, feedback control, and embedded systems.</p></div>
+        <div class="experience-item award-with-figure">
+          <button class="figure-button" type="button" aria-label="Enlarge Shanghai engineering competition photo" aria-haspopup="dialog">
+            <img src="assets/awards/shanghai-engineering-competition.png" alt="A robot with a manipulator on the Shanghai engineering competition course." width="487" height="305" />
+          </button>
+          <div><p class="date">2022</p><h3>Shanghai University Student Engineering Practice and Innovation Competition</h3><p>Grand Prize · Team Captain</p><p class="muted">Computer vision, feedback control, and embedded systems.</p></div>
         </div>
+      </section>
+      <section id="technical-skills" aria-labelledby="technical-skills-title">
+        <h2 id="technical-skills-title">Technical Skills</h2>
+        <h3>Programming</h3>
+        <p>Python, MATLAB, C, Tcl, Verilog; Linux/Bash.</p>
+        <h3>LLM Training and Inference</h3>
+        <p>PyTorch, LLaMA-Factory, ms-swift, Megatron, verl, Ray, vLLM; GPU clusters (up to 9 nodes, 36 NVIDIA A100 80GB GPUs).</p>
+        <h3>Robotics and Control</h3>
+        <p>OpenCV, SolidWorks; STM32, K210 (MaixPy), FPGA; Speedgoat.</p>
       </section>
       <footer class="footer">© 2026 Chen Yang</footer>
     </main>
   </div>
-  <dialog class="image-preview" aria-label="Enlarged paper figure">
+  <dialog class="image-preview" aria-label="Enlarged image">
     <img alt="" draggable="false" />
     <p>Click anywhere to close · Esc</p>
   </dialog>
